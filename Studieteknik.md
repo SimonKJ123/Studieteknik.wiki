@@ -1,0 +1,15 @@
+# Studieteknik
+
+### Målpind : [Se Målpind](https://github.com/SimonKJ123/Studieteknik/wiki/M%C3%A5lpind)
+
+### MarkDown : [Tutorial](https://www.markdowntutorial.com/)
+
+#### Markdown Lessons
+
+[Lesson 1](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%201.PNG)  
+[Lesson 2](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%202.PNG)  
+[Lesson 3](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%203.PNG)  
+[Lesson 4](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%204.PNG)  
+[Lesson 5](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%205.PNG)  
+[Lesson 6](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%206.PNG)  
+[Lesson 7](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%207.PNG)  
