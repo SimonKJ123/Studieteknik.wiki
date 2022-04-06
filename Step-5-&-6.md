@@ -16,3 +16,9 @@ Planlæg din dage med arbejde tag fri og planlæg.
 
 #### Organisering
 Ryd op på ens computer og hold styr på ens papir.
+
+#### Opbevaring af ideer 
+skriv hurtig dine ideer ned og have det altid tilgængeligt.
+
+#### Hav to hjerner
+hold arbejde fra fritiden.
