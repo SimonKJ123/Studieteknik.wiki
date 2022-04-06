@@ -1,4 +1,3 @@
-# Softwareudviklingsmodeller
 
 Inception  
 Elabortioan  
