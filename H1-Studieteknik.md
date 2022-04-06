@@ -1,7 +1,7 @@
 # Studieteknik
 
 ### Målpind : [Se Målpind](https://github.com/SimonKJ123/Studieteknik/wiki/M%C3%A5lpind)
-
+***
 ### MarkDown : [Tutorial](https://www.markdowntutorial.com/)
 
 #### Markdown Lessons
