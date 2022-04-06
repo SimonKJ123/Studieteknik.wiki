@@ -1,5 +1,7 @@
 ### Step 1
-Mød op forberet og have styr på matrialet.
+Mød op forberet og have styr på matrialet.'
+
+***
 
 ### Step 2
 Det mere effektivt at tage noter på papir istedet for laptop fordi du tager det vigtigste info istedet for at tage det helle ned.
