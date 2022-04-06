@@ -14,4 +14,7 @@ TEST/Release
 ***
 ### Agil
 ![AgilModel](https://user-images.githubusercontent.com/46685145/161928153-b35be9d4-84b3-47c0-8120-28bfece379e0.png)  
+***
+### Scrum
+![scrumartefakter](https://user-images.githubusercontent.com/46685145/161932261-94200019-ad72-4f5f-9dbf-6bf06da06139.png)
 
