@@ -1,8 +1,8 @@
 
-Inception  
-Elabortioan  
-implemention  
-TEST/Release  
+**Inception**  
+**Elabortioan**  
+**implemention**  
+**TEST/Release**  
 
 ![Anaylse](https://user-images.githubusercontent.com/46685145/161927598-e536ce63-4343-4488-8ca7-7ae6d3f8477e.PNG)
 ***
