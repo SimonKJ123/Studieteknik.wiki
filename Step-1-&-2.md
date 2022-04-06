@@ -15,3 +15,5 @@ Flow method er en god visuel måde at holde styr på et emne.
 #### The write on slide method
 the lazy mans approach skriver bare alt ned.
 
+[Tilbage](https://github.com/SimonKJ123/Studieteknik/wiki/H1-Studieteknik)
+
