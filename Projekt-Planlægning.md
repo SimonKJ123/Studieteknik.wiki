@@ -17,4 +17,4 @@ _Kan man anvende nogle af agile værktøjer i dele af vandfaldmodellen? Hvis ja 
 
 Vandfladsmodellen har flere risikoer for at ikke producere hvad kunden ønsker i forhold til Agil hvor kunden selv er med inde i projektet og kan se om der noget de ønsker at ændre igennem processen. 
 
-https://github.com/SimonKJ123/Studieteknik/wiki/H1-Studieteknik
+[Tilbage](https://github.com/SimonKJ123/Studieteknik/wiki/H1-Studieteknik)
