@@ -32,4 +32,4 @@
 * [Chart](https://github.com/SimonKJ123/Studieteknik/projects/1)
 ***
 ### Projekt Plan
-[Plan for næste projekt](https://github.com/SimonKJ123/Studieteknik/wiki/Projekt-Planl%C3%A6gning)
+* [Plan for næste projekt](https://github.com/SimonKJ123/Studieteknik/wiki/Projekt-Planl%C3%A6gning)
