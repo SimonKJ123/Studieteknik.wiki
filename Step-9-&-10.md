@@ -7,3 +7,6 @@ Derefter tager du alt det vigtigste info ud.
 ***
 
 ### Step 10
+
+
+[Tilbage](https://github.com/SimonKJ123/Studieteknik/wiki/H1-Studieteknik)
