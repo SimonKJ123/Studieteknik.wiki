@@ -17,4 +17,8 @@
 ***
 #### Thomas Frank 10 Steps
 
-[Steps 1 & 2](https://github.com/SimonKJ123/Studieteknik/wiki/Step-1-&-2)
+[Steps 1 & 2](https://github.com/SimonKJ123/Studieteknik/wiki/Step-1-&-2)  
+[Steps 3 & 4](https://github.com/SimonKJ123/Studieteknik/wiki/Step-3-&-4)  
+[Steps 5 & 6](https://github.com/SimonKJ123/Studieteknik/wiki/Step-5-&-6)  
+[Steps 7 & 8](https://github.com/SimonKJ123/Studieteknik/wiki/Step-7-&-8)  
+[Steps 9 & 10](https://github.com/SimonKJ123/Studieteknik/wiki/Step-9-&-10)  
