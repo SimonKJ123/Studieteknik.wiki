@@ -7,6 +7,7 @@ Jeg har tænkt mig at bruge V-Modellen fordi du har et kørerne program der test
 ***
 ### Er Vandfaldsmodel og V-Model nødvendig når man Agil?
 _I **Planlægning af projekterside**, overvej/beskriv om der overhoved er brug for vandfaldmodellen eller V-modellen mere når man har agile? Hvis der er, hvornår er det så bedst at bruge vandfaldmodellen end agile?_
+
 Det kommer meget an på situationen og hvad kunden vil have derfor er der stadig brug for V-Modellen og Vandfaldsmodellen.
 
 Vandfaldsmodellen ville være bedre i situationer hvor kunden ikke ved hvad de vil have og beder om kreativt projekt.
