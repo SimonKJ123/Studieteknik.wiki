@@ -16,3 +16,5 @@ Vandfaldsmodellen ville være bedre i situationer hvor kunden ikke ved hvad de v
 _Kan man anvende nogle af agile værktøjer i dele af vandfaldmodellen? Hvis ja i hvilket værktøj fra agile syntes i er god at implementere i vandfaldmodellen og hvorhendi vandfaldmodellen?_
 
 Vandfladsmodellen har flere risikoer for at ikke producere hvad kunden ønsker i forhold til Agil hvor kunden selv er med inde i projektet og kan se om der noget de ønsker at ændre igennem processen. 
+
+https://github.com/SimonKJ123/Studieteknik/wiki/H1-Studieteknik
