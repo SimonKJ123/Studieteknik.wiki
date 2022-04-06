@@ -23,4 +23,6 @@ Ryd op på ens computer og hold styr på ens papir.
 skriv hurtig dine ideer ned og have det altid tilgængeligt.
 
 #### Hav to hjerner
-hold arbejde fra fritiden.
+hold arbejde fra fritiden
+
+[Tilbage](https://github.com/SimonKJ123/Studieteknik/wiki/H1-Studieteknik)
