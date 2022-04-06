@@ -29,4 +29,4 @@
 
 *** 
 ### BurndownChart
-[Chart](https://github.com/SimonKJ123/Studieteknik/projects/1)
+* [Chart](https://github.com/SimonKJ123/Studieteknik/projects/1)
