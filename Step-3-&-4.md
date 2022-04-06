@@ -27,3 +27,4 @@ afset tid til vær del af opgaven.
 #### Daily planning
 planlæg din opgave ud på dagen.
 
+[Tilbage](https://github.com/SimonKJ123/Studieteknik/wiki/H1-Studieteknik)
