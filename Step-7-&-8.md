@@ -12,3 +12,5 @@ Sitting back in your chair and watching your teacher do math makes you good atâ€
 
 
 He talks about this game called habitica which is a habit game where you get daily tasks and habits u earn points for completing these tasks and if you dont you take damage along with your party if you're in one.
+
+[Tilbage](https://github.com/SimonKJ123/Studieteknik/wiki/H1-Studieteknik)
