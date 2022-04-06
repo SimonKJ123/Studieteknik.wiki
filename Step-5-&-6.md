@@ -9,6 +9,8 @@ Holde forstyrelser ude med afslappende music eller en podcast.
 #### Distraheringer
 fx. kæledyr, andre folk og sig nej til ting vis folk skriver til dig når du arbejder.
 
+***
+
 ### Step 6
 
 #### Oversigt af ens opgaver
