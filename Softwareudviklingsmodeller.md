@@ -16,5 +16,16 @@
 ![AgilModel](https://user-images.githubusercontent.com/46685145/161928153-b35be9d4-84b3-47c0-8120-28bfece379e0.png)  
 ***
 ### Scrum
-![scrumartefakter](https://user-images.githubusercontent.com/46685145/161932261-94200019-ad72-4f5f-9dbf-6bf06da06139.png)
+![scrumartefakter](https://user-images.githubusercontent.com/46685145/161932896-4c5b73f2-d54a-45db-8c6b-8ea000b653f7.png)
+***
+### Backlog Eksempel
+![productbacklog](https://user-images.githubusercontent.com/46685145/161932944-575f842b-0fe2-4b68-95f6-67f32f8ceb3a.png)
+***
+### Sprint Backlog
+![sprintbacklog](https://user-images.githubusercontent.com/46685145/161933092-cc08c484-1718-42ec-9a2c-37177e91994a.png)
+***
+### Forskellige Typer Backlog
+![forskelligebacklog](https://user-images.githubusercontent.com/46685145/161933309-9be27c6c-ac69-44f8-a1ae-5657dbf25899.png)
+***
+
 
