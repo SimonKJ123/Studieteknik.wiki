@@ -13,6 +13,8 @@ Scar
 Læs bogen bagfra, skim tesken og hold øje med formatering.
 Tag noter fra tekst eller marker i teksten.
 
+***
+
 ### Step 4
 
 #### Plan like a general
