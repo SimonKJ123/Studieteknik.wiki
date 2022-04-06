@@ -13,3 +13,6 @@
 * [Lesson 5](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%205.PNG)  
 * [Lesson 6](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%206.PNG)  
 * [Lesson 7](https://github.com/SimonKJ123/Studieteknik/blob/main/Markdown%20Lesson%207.PNG)  
+
+#### Thomas Frank 10 Steps
+
