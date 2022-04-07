@@ -36,3 +36,7 @@
 ***
 ### Case
 * [Use Case](https://github.com/SimonKJ123/Studieteknik/wiki/Use-Case)
+* 
+***
+### WireFrame
+* [WireFrame](https://github.com/SimonKJ123/Studieteknik/wiki/WireFrame)
