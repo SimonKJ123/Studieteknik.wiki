@@ -5,7 +5,7 @@ Write everything you know down
 
 Develop focus and key questions
 
-Define focus for the task ahead
+Define focus for the task ahead  
 Conduct better research
 
 #### Only use time on relevant 
