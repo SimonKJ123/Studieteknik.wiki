@@ -41,4 +41,4 @@
 ### IPhone App
 * [WireFrame](https://github.com/SimonKJ123/Studieteknik/wiki/WireFrame)
 * [Mockup](https://github.com/SimonKJ123/Studieteknik/wiki/MockUp)
-*
+* [Prototype](https://github.com/SimonKJ123/Studieteknik/wiki/Prototype)
