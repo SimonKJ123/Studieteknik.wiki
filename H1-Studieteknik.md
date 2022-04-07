@@ -37,8 +37,6 @@
 ### Case
 * [Use Case](https://github.com/SimonKJ123/Studieteknik/wiki/Use-Case)
 * [Case Beskrivelse](https://github.com/SimonKJ123/Studieteknik/wiki/Case-Beskrivelse)
-***
-### IPhone App
 * [WireFrame](https://github.com/SimonKJ123/Studieteknik/wiki/WireFrame)
 * [Mockup](https://github.com/SimonKJ123/Studieteknik/wiki/MockUp)
 * [Prototype](https://github.com/SimonKJ123/Studieteknik/wiki/Prototype)
