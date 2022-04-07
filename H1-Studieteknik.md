@@ -34,7 +34,7 @@
 ### Projekt Plan
 * [Plan for næste projekt](https://github.com/SimonKJ123/Studieteknik/wiki/Projekt-Planl%C3%A6gning)
 ***
-### Case
+### Use Case
 * [Use Case](https://github.com/SimonKJ123/Studieteknik/wiki/Use-Case)
 * [Case Beskrivelse](https://github.com/SimonKJ123/Studieteknik/wiki/Case-Beskrivelse)
 * [WireFrame](https://github.com/SimonKJ123/Studieteknik/wiki/WireFrame)
